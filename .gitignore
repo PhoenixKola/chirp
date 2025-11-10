@@ -12,6 +12,7 @@ yarn-error.log*
 
 # Env & local configs
 .env*
+.env.*
 !.env.example
 
 # OS / editor
@@ -24,3 +25,35 @@ Thumbs.db
 web/.next/
 web/out/
 web/.turbo/
+
+# .NET build output
+api/bin/
+api/obj/
+api/.vs/
+api/TestResults/
+
+# User-specific files
+api/**/*.user
+api/**/*.suo
+api/**/*.userosscache
+api/**/*.sln.docstates
+
+# NuGet
+api/**/*.nupkg
+api/**/packages/
+api/**/project.lock.json
+api/**/project.fragment.lock.json
+
+# EF Core / local DBs
+api/**/*.db
+api/**/*.db-shm
+api/**/*.db-wal
+api/**/*.sqlite*
+api/chirp.db
+
+# Logs
+api/**/*.log
+
+# Local settings (keep appsettings.json; ignore machine-local overrides)
+api/**/appsettings.*.Local.json
+api/**/secrets.json
